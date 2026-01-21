@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+.btn-emergency {
+  @apply w-full aspect-square flex flex-col items-center justify-center rounded-2xl shadow-lg transition-transform active:scale-95 text-white font-bold text-xl gap-2;
+}
