@@ -93,7 +93,10 @@ Open 4 separate terminals:
     cd client-driver
     npm run dev
     ```
-
+1.  **Server:**
+2.  **User App:**
+3.  **Admin Dashboard:**
+4.  **Driver App:**
 ---
 
 ## 🔑 Login Credentials
