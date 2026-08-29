@@ -115,7 +115,6 @@ Open 4 separate terminals:
 *   **Police:** `police@resqnet.com` / `driver123`
 *   **Fire:** `fire@resqnet.com` / `driver123`
 
----
 
 ## 📱 How to Demo
 
@@ -128,10 +127,3 @@ Open 4 separate terminals:
     *   Click **"Start Navigation"** to update status.
 5.  **Resolve:** Click **"Mark Resolved"** on the Driver App or Admin Dashboard to finish.
 
----
-
-## ⚠️ Troubleshooting
-
-*   **"Connection Error":** Ensure the **Server** terminal is running and says "Connected to MongoDB".
-*   **"Map Wiggles":** We fixed this! If it happens, reload the Driver page.
-*   **"Login Failed":** Restart the server (`Ctrl+C` then `npm run dev`) to reset the valid users.
