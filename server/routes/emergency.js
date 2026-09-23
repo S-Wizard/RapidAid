@@ -4,7 +4,6 @@ const Emergency = require('../models/Emergency');
 const User = require('../models/User');
 const auth = require('../middleware/auth');
 
-// Create Emergency
 router.post('/', auth, async (req, res) => {
     try {
         const { type, latitude, longitude } = req.body;
